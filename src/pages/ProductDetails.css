@@ -1,0 +1,16 @@
+.breadcrumb {
+  font-size: 0.82rem;
+  color: var(--text-light);
+  margin-bottom: 28px;
+}
+.breadcrumb a { color: var(--text-light); transition: color 0.2s; }
+.breadcrumb a:hover { color: var(--accent); }
+.breadcrumb span { color: var(--text); font-weight: 500; }
+
+.related-section { margin-top: 70px; }
+
+.back-link {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
